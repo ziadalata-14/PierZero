@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "publicationOrigin": "https://pierzero-gypqzyhx.manus.game",
+  "title": "Pier Zero",
+  "description": "Fast, style-ranked 3D browser FPS set in a storm-lit container port. Hold Kestrel Terminal against 8 waves of masked mercenaries, Sentinel robots, robot hounds and Exo heavies, then bring down The Warden — or jump into 6-bot Deathmatch.",
+  "defaultCaptions": {
+    "x": "Survived 8 waves of Pier Zero, a 3D browser FPS set in a storm-lit container port against masked mercs, Sentinel robots, exosuits, and The Warden. Can you hold Kestrel Terminal?",
+    "facebook": "Pier Zero is a fast, push-forward 3D first-person shooter right in your browser. Wield the M4, M870, RPG-X, and frag grenades across 8 Onslaught waves or 6-bot Deathmatch.",
+    "reddit": "Pier Zero — a browser 3D push-forward FPS with recharging armor, a style rank meter, stackable between-wave augments, and a boss fight against The Warden",
+    "discord": "Pier Zero — 8 waves, 1 Warden, SSS rank or bust. Beat my score!"
+  },
+  "assets": {
+    "og": {
+      "digest": "sha256:ae037ff929c1ff1d53840e7d17f008794eb1dc607637cb29aa55dc97dd94aadb",
+      "path": "share/ae037ff929c1ff1d53840e7d17f008794eb1dc607637cb29aa55dc97dd94aadb.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630,
+      "sizeBytes": 1256876,
+      "sourcePath": "assets/share/og.png"
+    },
+    "favicon": {
+      "digest": "sha256:9081d384e70c8f5df3e8ef6b974cfb89d7c3c258cdd55b6bc19cfa328678db0b",
+      "path": "share/9081d384e70c8f5df3e8ef6b974cfb89d7c3c258cdd55b6bc19cfa328678db0b.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sizeBytes": 358443,
+      "sourcePath": "assets/share/favicon.png"
+    }
+  }
+}
